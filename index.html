@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>РостПрофи — анализ навыков и карьерный рост</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">РостПрофи</a>
+
+      <nav class="nav" id="mainNav">
+        <a href="#audience">Для кого</a>
+        <a href="#how">Как работает</a>
+        <a href="#report">Отчёт</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#start">Начать бесплатно</a>
+      </nav>
+
+      <button
+        class="burger"
+        id="burgerBtn"
+        type="button"
+        aria-label="Открыть меню"
+        aria-controls="mainNav"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__content" data-animate>
+        <h1>Бесплатный анализ навыков</h1>
+
+        <p class="hero__subtitle">
+          Поймите, каких компетенций не хватает для новой роли,
+          повышения или смены траектории
+        </p>
+
+        <p class="hero__text">
+          Загрузите резюме — получите карту разрыва компетенций
+          и персональную стратегию развития
+        </p>
+
+        <button class="btn btn-primary" type="button">
+          Начать
+        </button>
+
+        <div class="stats">
+          <div class="stat" data-animate style="--delay: 0.1s;">
+            <h3>12 400+</h3>
+            <p>специалистов</p>
+          </div>
+
+          <div class="stat" data-animate style="--delay: 0.2s;">
+            <h3>340+</h3>
+            <p>профессий</p>
+          </div>
+
+          <div class="stat" data-animate style="--delay: 0.3s;">
+            <h3>4,8 / 5</h3>
+            <p>средняя оценка</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="barrier">
+      <div class="container">
+        <div data-animate>
+          <h2>РостПрофи — главный барьер роста</h2>
+
+          <p class="section-desc">
+            Работодатели фиксируют несоответствие навыков требованиям рынка.
+            Часто специалист хочет развиваться, но не понимает, с чего начать.
+          </p>
+        </div>
+
+        <div class="cards cards-3">
+          <div class="card" data-animate style="--delay: 0.1s;">
+            <h3>Устаревшие программы</h3>
+            <p>
+              Образование часто отстаёт от реальных требований рынка труда.
+            </p>
+          </div>
+
+          <div class="card" data-animate style="--delay: 0.2s;">
+            <h3>Хаотичное обучение</h3>
+            <p>
+              Курсы без стратегии не всегда приводят к карьерному результату.
+            </p>
+          </div>
+
+          <div class="card" data-animate style="--delay: 0.3s;">
+            <h3>Нет ориентира</h3>
+            <p>
+              Непонятно, какие навыки критичны именно для выбранной роли.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience" id="audience">
+      <div class="container">
+        <div data-animate>
+          <h2>ДЛЯ КОГО РостПрофи</h2>
+
+          <p class="section-desc">
+            Сервис помогает понять, какие навыки уже есть, чего не хватает
+            и как двигаться к следующему карьерному уровню.
+          </p>
+        </div>
+
+        <div class="audience__grid">
+          <div class="audience-card" data-animate style="--delay: 0.1s;">
+            <div class="audience-card__icon">01</div>
+
+            <h3>Студентам и выпускникам</h3>
+
+            <p>
+              Поможет понять, какие навыки нужны для первой работы
+              и как собрать сильное портфолио.
+            </p>
+          </div>
+
+          <div class="audience-card" data-animate style="--delay: 0.2s;">
+            <div class="audience-card__icon">02</div>
+
+            <h3>Начинающим специалистам</h3>
+
+            <p>
+              Покажет, какие компетенции мешают расти быстрее
+              и что стоит прокачать в первую очередь.
+            </p>
+          </div>
+
+          <div class="audience-card" data-animate style="--delay: 0.3s;">
+            <div class="audience-card__icon">03</div>
+
+            <h3>Тем, кто меняет профессию</h3>
+
+            <p>
+              Поможет оценить разрыв между текущим опытом
+              и требованиями новой карьерной роли.
+            </p>
+          </div>
+
+          <div class="audience-card" data-animate style="--delay: 0.4s;">
+            <div class="audience-card__icon">04</div>
+
+            <h3>Специалистам для повышения</h3>
+
+            <p>
+              Покажет, каких навыков не хватает для перехода
+              на более сильную позицию.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="container">
+        <div data-animate>
+          <h2>КАК ЭТО РАБОТАЕТ</h2>
+
+          <p class="section-desc">
+            Три простых шага от загрузки резюме до персонального плана развития.
+          </p>
+        </div>
+
+        <div class="cards cards-3">
+          <div class="card" data-animate style="--delay: 0.1s;">
+            <h3>Загрузите резюме</h3>
+
+            <p>
+              Система распознаёт компетенции и оценивает уровень
+              по каждому профессиональному направлению.
+            </p>
+          </div>
+
+          <div class="card" data-animate style="--delay: 0.2s;">
+            <h3>Карта skill gap</h3>
+
+            <p>
+              Визуальная диаграмма показывает разрыв между вашими навыками
+              и требованиями выбранной роли.
+            </p>
+          </div>
+
+          <div class="card" data-animate style="--delay: 0.3s;">
+            <h3>Следуйте roadmap</h3>
+
+            <p>
+              Получите стратегию с ресурсами, сроками и приоритетами —
+              не просто случайный список курсов.
+            </p>
+          </div>
+        </div>
+
+        <div class="center" data-animate>
+          <button class="btn btn-primary" type="button">
+            Начать
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="report" id="report">
+      <div class="container">
+        <div class="report__inner">
+
+          <div class="report__content" data-animate>
+            <h2>ЧТО ВЫ ПОЛУЧИТЕ ПОСЛЕ АНАЛИЗА</h2>
+
+            <p class="report__text">
+              РостПрофи не просто показывает список слабых мест.
+              Вы получаете понятный отчёт с приоритетами, сроками
+              и рекомендациями по развитию.
+            </p>
+
+            <div class="report__list">
+              <div class="report-item">
+                <span>01</span>
+
+                <div>
+                  <h3>Карту текущих навыков</h3>
+                  <p>
+                    Система определит сильные стороны и зоны роста
+                    на основе вашего опыта.
+                  </p>
+                </div>
+              </div>
+
+              <div class="report-item">
+                <span>02</span>
+
+                <div>
+                  <h3>Skill gap по выбранной роли</h3>
+                  <p>
+                    Вы увидите, насколько ваши навыки соответствуют
+                    требованиям рынка.
+                  </p>
+                </div>
+              </div>
+
+              <div class="report-item">
+                <span>03</span>
+
+                <div>
+                  <h3>Roadmap развития</h3>
+                  <p>
+                    Пошаговый план: что изучать сначала, что позже
+                    и зачем это нужно.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="report__preview" data-animate style="--delay: 0.2s;">
+            <div class="report-panel">
+              <div class="report-panel__top">
+                <div>
+                  <p>Профиль навыков</p>
+                  <h3>UX/UI Designer</h3>
+                </div>
+
+                <span>78%</span>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-row__info">
+                  <span>UI-дизайн</span>
+                  <strong>86%</strong>
+                </div>
+
+                <div class="skill-bar">
+                  <div class="skill-bar__fill" style="--value: 86%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-row__info">
+                  <span>UX-исследования</span>
+                  <strong>64%</strong>
+                </div>
+
+                <div class="skill-bar">
+                  <div class="skill-bar__fill" style="--value: 64%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-row__info">
+                  <span>Прототипирование</span>
+                  <strong>72%</strong>
+                </div>
+
+                <div class="skill-bar">
+                  <div class="skill-bar__fill" style="--value: 72%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-row__info">
+                  <span>Аналитика продукта</span>
+                  <strong>48%</strong>
+                </div>
+
+                <div class="skill-bar">
+                  <div
+                    class="skill-bar__fill skill-bar__fill--warning"
+                    style="--value: 48%;"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="report-roadmap">
+                <h4>Ближайший фокус</h4>
+
+                <div class="roadmap-step">
+                  <span></span>
+                  <p>Прокачать UX-исследования</p>
+                </div>
+
+                <div class="roadmap-step">
+                  <span></span>
+                  <p>Собрать 2 кейса в портфолио</p>
+                </div>
+
+                <div class="roadmap-step">
+                  <span></span>
+                  <p>Изучить продуктовые метрики</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+      <div class="container">
+        <div data-animate>
+          <h2>НАШИ ПРЕИМУЩЕСТВА</h2>
+
+          <p class="section-desc">
+            Почему РостПрофи, а не просто курсы?
+            Существующие сервисы учат. Мы показываем — чему учиться и зачем.
+          </p>
+        </div>
+
+        <div class="cards cards-2">
+          <div class="card" data-animate style="--delay: 0.1s;">
+            <h3>Реальные данные рынка</h3>
+
+            <p>
+              Сравнение с тысячами актуальных вакансий
+              и требованиями работодателей.
+            </p>
+          </div>
+
+          <div class="card" data-animate style="--delay: 0.2s;">
+            <h3>Карта компетенций</h3>
+
+            <p>
+              Интерактивный гид по сильным сторонам,
+              слабым местам и зонам роста.
+            </p>
+          </div>
+
+          <div class="card" data-animate style="--delay: 0.3s;">
+            <h3>Персональный roadmap</h3>
+
+            <p>
+              Последовательный план развития с понятными приоритетами.
+            </p>
+          </div>
+
+          <div class="card" data-animate style="--delay: 0.4s;">
+            <h3>Трекинг развития</h3>
+
+            <p>
+              Отслеживайте прогресс и видимость соответствия требованиям рынка.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan">
+      <div class="container">
+        <div data-animate>
+          <h2>ПЛАН РАЗВИТИЯ — ВАШ КАРЬЕРНЫЙ РОСТ</h2>
+
+          <p class="section-desc">
+            Более 12 000 специалистов уже построили карьеру с помощью РостПрофи.
+          </p>
+        </div>
+
+        <div class="reviews">
+          <div class="review" data-animate style="--delay: 0.1s;">
+            <div class="review__top">
+              <strong>Дмитрий Орлов</strong>
+              <span>5,0</span>
+            </div>
+
+            <p class="review__role">Системный аналитик</p>
+
+            <p>
+              Перешёл в продуктовую аналитику за 4 месяца.
+              Roadmap разложил всё по полочкам: какие инструменты учить,
+              в каком порядке и почему.
+            </p>
+          </div>
+
+          <div class="review" data-animate style="--delay: 0.2s;">
+            <div class="review__top">
+              <strong>Анна Воронова</strong>
+              <span>4,8</span>
+            </div>
+
+            <p class="review__role">Графический дизайнер</p>
+
+            <p>
+              Анализ показал, что не хватает UX и motion design.
+              За 4 месяца я сделала три кейса для портфолио
+              и получила офферы от IT-компаний.
+            </p>
+          </div>
+
+          <div class="review" data-animate style="--delay: 0.3s;">
+            <div class="review__top">
+              <strong>Ольга Тихонова</strong>
+              <span>4,9</span>
+            </div>
+
+            <p class="review__role">Менеджер по продукту</p>
+
+            <p>
+              Roadmap показал, что для продуктовой роли важны
+              не бесконечные курсы, а реальные проекты
+              и конкретные инструменты.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section class="cta" id="start">
+      <div class="container center" data-animate>
+        <h2>Начните бесплатно прямо сейчас</h2>
+
+        <p class="section-desc">
+          Первый анализ навыков — без регистрации и оплаты.
+        </p>
+
+        <div class="cta__buttons">
+          <button class="btn btn-primary" type="button">
+            Проанализировать навыки
+          </button>
+
+          <button class="btn btn-secondary" type="button">
+            Скачать Windows/Mac OS
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <a href="#" class="logo">РостПрофи</a>
+
+        <p>
+          Аналитическая платформа оценки навыков и карьерного роста.
+        </p>
+
+        <p>
+          Персональный план развития для специалистов разных направлений.
+        </p>
+      </div>
+
+      <div class="footer__right">
+        <a href="#">Продукт</a>
+        <a href="#audience">Для кого</a>
+        <a href="#how">Как работает</a>
+        <a href="#report">Отчёт</a>
+        <a href="#advantages">Преимущества</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      © 2025 РостПрофи, все права защищены.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
